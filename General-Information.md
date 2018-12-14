@@ -1,0 +1,14 @@
+## Infos:
+
+## Warnings:
+### WCER-W1
+**Chrome Extension Reloader Plugin runs only on NODE_ENV=development**
+This means that the environment variable is not set to _development_, and the plugin
+will not be included on the building process. To not see this warning, make sure to not
+add this plugin on the non development Webpack configuration.
+
+## Errors:
+### WCER-E1
+**Background script entry is required.**
+The error is raised whenever no _background script_ is provided through the plugin options.
+Without the background script, Webpack Chrome Extension reloader is unable to access the [extension lifecycle](https://developer.chrome.com/apps/app_lifecycle) through the [chrome.runtime](https://developer.chrome.com/apps/runtime) to execute the proper extension reload.
