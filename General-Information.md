@@ -1,5 +1,3 @@
-## Infos:
-
 ## Warnings:
 ### WCER-W1
 **Chrome Extension Reloader Plugin runs only on NODE_ENV=development**
@@ -15,7 +13,7 @@ Without the background script, Webpack Chrome Extension reloader is unable to ac
 ```js
 entry: {
     //...
-    background: './my-background-script.js' // *This is required
+    background: './background.js' // *This is required
 },
 //...
 plugins: [
@@ -28,4 +26,4 @@ plugins: [
     })
 ]
 ```
-If your **extension don't have background script**, at least provide a empty `background.js` on development mode.
+If your **extension don't have background script**, at least provide an empty `background.js` on both manifest.json and Webpack plugin config, on **development mode**.
