@@ -12,3 +12,20 @@ add this plugin on the non development Webpack configuration.
 **Background script entry is required.**
 The error is raised whenever no _background script_ is provided through the plugin options.
 Without the background script, Webpack Chrome Extension reloader is unable to access the [extension lifecycle](https://developer.chrome.com/apps/app_lifecycle) through the [chrome.runtime](https://developer.chrome.com/apps/runtime) to execute the proper extension reload.
+```js
+entry: {
+    //...
+    background: './my-background-script.js' // *This is required
+},
+//...
+plugins: [
+    new ChromeExtensionReloader({
+      //...
+      entries: { 
+        // ...
+        background: 'background' // *This is required
+      }
+    })
+]
+```
+If your **extension don't have background script**, at least provide a empty `background.js` on development mode.
