@@ -9,7 +9,7 @@
 </div>
 
 ## Index
- - Installing [todo]
+ - [Installing](Installing)
  - Requirements [todo]
  - Adding to a Project [todo]
  - Running the Client [todo]
