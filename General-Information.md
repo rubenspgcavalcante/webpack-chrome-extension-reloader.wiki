@@ -1,6 +1,6 @@
 ## Warnings:
 ### WCER-W1
-**Chrome Extension Reloader Plugin runs only on webpack --mode=development**
+**Warning, Chrome Extension Reloader Plugin was not enabled! It runs only on webpack --mode=development**
 This means that the webpack **[option.mode](https://webpack.js.org/concepts/mode/)** isn't "_development_", and the plugin
 will not be included on the building process. To not see this warning, make sure to not
 add this plugin on the non development mode, on Webpack configuration.
