@@ -7,7 +7,7 @@ will not be included on the building process. To not see this warning, make sure
 add this plugin on the non development mode, on Webpack configuration.
 
 ### WCER-W2
-**Warning, Chrome browser with unexpected version format. Expected x.x.x.x, Provided <version>**
+**Warning, Chrome browser with unexpected version format. Expected x.x.x.x, Provided $VERSION**
 
 This warning happens when isn't possible to identify the version of the Chrome being used to run the extension. This is important because of the [fast reload lock](https://github.com/rubenspgcavalcante/webpack-chrome-extension-reloader/issues/2), present on old versions of Chrome. This will cause the extension to fallback into the throttle mode to prevent extension locking. This doesn't cause any errors and the compilation should work just fine.
 
